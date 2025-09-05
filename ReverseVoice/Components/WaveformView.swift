@@ -41,6 +41,9 @@ struct WaveformView: View {
             }
             .onChange(of: isRecording) { recording in
                 if recording {
+                    // Clear previous recording data and start fresh
+                    audioLevels.removeAll()
+                    animatedAudioLevels.removeAll()
                     startPulseAnimation()
                 } else {
                     stopPulseAnimation()
@@ -53,7 +56,14 @@ struct WaveformView: View {
     // SwiftUI implementation without Canvas/Metal dependencies
     private func swiftUIWaveformView(size: CGSize) -> some View {
         HStack(alignment: .center, spacing: 1) {
-            let levelsToUse = audioLevels.isEmpty ? placeholderLevels : (animatedAudioLevels.isEmpty ? audioLevels : animatedAudioLevels)
+            // Use real audio levels when recording, placeholder when not recording
+            let levelsToUse: [Float]
+            if isRecording && !audioLevels.isEmpty {
+                levelsToUse = animatedAudioLevels.isEmpty ? audioLevels : animatedAudioLevels
+            } else {
+                levelsToUse = placeholderLevels
+            }
+            
             let centerHeight = size.height * 0.4
             
             ForEach(0..<maxLevels, id: \.self) { index in

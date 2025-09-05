@@ -133,6 +133,7 @@ class AudioRecordingService: NSObject, ObservableObject {
         stopTimers()
         isRecording = false
         recordingDuration = 0
+        audioLevel = 0.0  // Reset audio level when stopping
     }
     
     private func startTimers() {
@@ -161,18 +162,32 @@ class AudioRecordingService: NSObject, ObservableObject {
     
     @MainActor
     private func updateAudioLevel() {
-        guard let recorder = audioRecorder, recorder.isRecording else { return }
+        guard let recorder = audioRecorder, recorder.isRecording else { 
+            audioLevel = 0.0
+            return 
+        }
         
         recorder.updateMeters()
-        let level = recorder.averagePower(forChannel: 0)
+        let averagePower = recorder.averagePower(forChannel: 0)
+        let peakPower = recorder.peakPower(forChannel: 0)
+        
+        // Use peak power for more responsive waveform
+        let level = max(averagePower, peakPower * 0.8)
         audioLevel = normalizeAudioLevel(level)
     }
     
     func normalizeAudioLevel(_ level: Float) -> Float {
-        let minDb: Float = -80
-        let maxDb: Float = 0
-        let normalized = (level - minDb) / (maxDb - minDb)
-        return max(0, min(1, normalized))
+        // Adjust range for better sensitivity
+        let minDb: Float = -60  // Changed from -80 for better sensitivity
+        let maxDb: Float = -10  // Changed from 0 to avoid distortion
+        
+        let clamped = max(minDb, min(maxDb, level))
+        let normalized = (clamped - minDb) / (maxDb - minDb)
+        
+        // Apply slight curve for better visual representation
+        let curved = pow(normalized, 0.7)
+        
+        return max(0, min(1, curved))
     }
 }
 
