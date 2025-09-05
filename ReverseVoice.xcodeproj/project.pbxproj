@@ -1,0 +1,466 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1A0001001A000000 /* ReverseVoiceApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000F001A000000 /* ReverseVoiceApp.swift */; };
+		1A0001011A000000 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000F011A000000 /* ContentView.swift */; };
+		1A0001021A000000 /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000F021A000000 /* PersistenceController.swift */; };
+		1A0001031A000000 /* ReverseVoice.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 1A000F031A000000 /* ReverseVoice.xcdatamodeld */; };
+		1A0001041A000000 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1A000F041A000000 /* Assets.xcassets */; };
+		1A0001061A000000 /* AudioRecordingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000F061A000000 /* AudioRecordingService.swift */; };
+		1A0001071A000000 /* AudioPlaybackService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000F071A000000 /* AudioPlaybackService.swift */; };
+		1A0001081A000000 /* FileManagerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000F081A000000 /* FileManagerService.swift */; };
+		1A0001091A000000 /* SettingsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000F091A000000 /* SettingsManager.swift */; };
+		1A000110A000000 /* RecordView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000F10A000000 /* RecordView.swift */; };
+		1A000111A000000 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000F11A000000 /* SettingsView.swift */; };
+		1A000112A000000 /* WaveformView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000F12A000000 /* WaveformView.swift */; };
+		1A000113A000000 /* RecordButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000F13A000000 /* RecordButton.swift */; };
+		1A000114A000000 /* PlaybackModeButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000F14A000000 /* PlaybackModeButton.swift */; };
+		1A000115A000000 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000F15A000000 /* AppSettings.swift */; };
+		1A000116A000000 /* AudioRecording.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000F16A000000 /* AudioRecording.swift */; };
+		1A000117A000000 /* Color+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000F17A000000 /* Color+Extensions.swift */; };
+		1A000118A000000 /* View+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000F18A000000 /* View+Extensions.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1A000EFD1A000000 /* ReverseVoice.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ReverseVoice.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A000F001A000000 /* ReverseVoiceApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReverseVoiceApp.swift; sourceTree = "<group>"; };
+		1A000F011A000000 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		1A000F021A000000 /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
+		1A000F041A000000 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1A000F051A000000 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1A000F061A000000 /* AudioRecordingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioRecordingService.swift; sourceTree = "<group>"; };
+		1A000F071A000000 /* AudioPlaybackService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlaybackService.swift; sourceTree = "<group>"; };
+		1A000F081A000000 /* FileManagerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileManagerService.swift; sourceTree = "<group>"; };
+		1A000F091A000000 /* SettingsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsManager.swift; sourceTree = "<group>"; };
+		1A000F10A000000 /* RecordView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordView.swift; sourceTree = "<group>"; };
+		1A000F11A000000 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		1A000F12A000000 /* WaveformView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaveformView.swift; sourceTree = "<group>"; };
+		1A000F13A000000 /* RecordButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordButton.swift; sourceTree = "<group>"; };
+		1A000F14A000000 /* PlaybackModeButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackModeButton.swift; sourceTree = "<group>"; };
+		1A000F15A000000 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		1A000F16A000000 /* AudioRecording.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioRecording.swift; sourceTree = "<group>"; };
+		1A000F17A000000 /* Color+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Extensions.swift"; sourceTree = "<group>"; };
+		1A000F18A000000 /* View+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+Extensions.swift"; sourceTree = "<group>"; };
+		1A000F251A000000 /* ReverseVoice.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = ReverseVoice.xcdatamodel; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1A000EFA1A000000 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1A000EF41A000000 = {
+			isa = PBXGroup;
+			children = (
+				1A000EFF1A000000 /* ReverseVoice */,
+				1A000EFE1A000000 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1A000EFE1A000000 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1A000EFD1A000000 /* ReverseVoice.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1A000EFF1A000000 /* ReverseVoice */ = {
+			isa = PBXGroup;
+			children = (
+				1A000F001A000000 /* ReverseVoiceApp.swift */,
+				1A000F011A000000 /* ContentView.swift */,
+				1A000F021A000000 /* PersistenceController.swift */,
+				1A000F031A000000 /* ReverseVoice.xcdatamodeld */,
+				1A000F051A000000 /* Info.plist */,
+				1A000F191A000000 /* Views */,
+				1A000F20A000000 /* Components */,
+				1A000F21A000000 /* Services */,
+				1A000F22A000000 /* Models */,
+				1A000F23A000000 /* Extensions */,
+				1A000F24A000000 /* Resources */,
+			);
+			path = ReverseVoice;
+			sourceTree = "<group>";
+		};
+		1A000F191A000000 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				1A000F10A000000 /* RecordView.swift */,
+				1A000F11A000000 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		1A000F20A000000 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				1A000F12A000000 /* WaveformView.swift */,
+				1A000F13A000000 /* RecordButton.swift */,
+				1A000F14A000000 /* PlaybackModeButton.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		1A000F21A000000 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				1A000F061A000000 /* AudioRecordingService.swift */,
+				1A000F071A000000 /* AudioPlaybackService.swift */,
+				1A000F081A000000 /* FileManagerService.swift */,
+				1A000F091A000000 /* SettingsManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		1A000F22A000000 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				1A000F15A000000 /* AppSettings.swift */,
+				1A000F16A000000 /* AudioRecording.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		1A000F23A000000 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				1A000F17A000000 /* Color+Extensions.swift */,
+				1A000F18A000000 /* View+Extensions.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		1A000F24A000000 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1A000F041A000000 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1A000EFC1A000000 /* ReverseVoice */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A00011C1A000000 /* Build configuration list for PBXNativeTarget "ReverseVoice" */;
+			buildPhases = (
+				1A000EF91A000000 /* Sources */,
+				1A000EFA1A000000 /* Frameworks */,
+				1A000EFB1A000000 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ReverseVoice;
+			productName = ReverseVoice;
+			productReference = 1A000EFD1A000000 /* ReverseVoice.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1A000EF51A000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					1A000EFC1A000000 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 1A000EF81A000000 /* Build configuration list for PBXProject "ReverseVoice" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1A000EF41A000000;
+			productRefGroup = 1A000EFE1A000000 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1A000EFC1A000000 /* ReverseVoice */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1A000EFB1A000000 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A0001041A000000 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1A000EF91A000000 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A0001001A000000 /* ReverseVoiceApp.swift in Sources */,
+				1A0001011A000000 /* ContentView.swift in Sources */,
+				1A0001021A000000 /* PersistenceController.swift in Sources */,
+				1A0001031A000000 /* ReverseVoice.xcdatamodeld in Sources */,
+				1A0001061A000000 /* AudioRecordingService.swift in Sources */,
+				1A0001071A000000 /* AudioPlaybackService.swift in Sources */,
+				1A0001081A000000 /* FileManagerService.swift in Sources */,
+				1A0001091A000000 /* SettingsManager.swift in Sources */,
+				1A000110A000000 /* RecordView.swift in Sources */,
+				1A000111A000000 /* SettingsView.swift in Sources */,
+				1A000112A000000 /* WaveformView.swift in Sources */,
+				1A000113A000000 /* RecordButton.swift in Sources */,
+				1A000114A000000 /* PlaybackModeButton.swift in Sources */,
+				1A000115A000000 /* AppSettings.swift in Sources */,
+				1A000116A000000 /* AudioRecording.swift in Sources */,
+				1A000117A000000 /* Color+Extensions.swift in Sources */,
+				1A000118A000000 /* View+Extensions.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1A00011A1A000000 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1A00011B1A000000 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1A00011D1A000000 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DKB256FS8U;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ReverseVoice/Info.plist;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Reverse Voice needs access to your microphone to record audio.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourcompany.reversevoice;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1A00011E1A000000 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DKB256FS8U;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ReverseVoice/Info.plist;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Reverse Voice needs access to your microphone to record audio.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourcompany.reversevoice;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A00011C1A000000 /* Build configuration list for PBXNativeTarget "ReverseVoice" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A00011D1A000000 /* Debug */,
+				1A00011E1A000000 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1A000EF81A000000 /* Build configuration list for PBXProject "ReverseVoice" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A00011A1A000000 /* Debug */,
+				1A00011B1A000000 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		1A000F031A000000 /* ReverseVoice.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				1A000F251A000000 /* ReverseVoice.xcdatamodel */,
+			);
+			currentVersion = 1A000F251A000000 /* ReverseVoice.xcdatamodel */;
+			path = ReverseVoice.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 1A000EF51A000000 /* Project object */;
+}
