@@ -55,17 +55,18 @@ struct WaveformView: View {
     
     // SwiftUI implementation without Canvas/Metal dependencies
     private func swiftUIWaveformView(size: CGSize) -> some View {
-        HStack(alignment: .center, spacing: 1) {
+        let levelsToUse: [Float] = {
             // Use real audio levels when recording, placeholder when not recording
-            let levelsToUse: [Float]
             if isRecording && !audioLevels.isEmpty {
-                levelsToUse = animatedAudioLevels.isEmpty ? audioLevels : animatedAudioLevels
+                return animatedAudioLevels.isEmpty ? audioLevels : animatedAudioLevels
             } else {
-                levelsToUse = placeholderLevels
+                return placeholderLevels
             }
-            
-            let centerHeight = size.height * 0.4
-            
+        }()
+        
+        let centerHeight = size.height * 0.4
+        
+        return HStack(alignment: .center, spacing: 1) {
             ForEach(0..<maxLevels, id: \.self) { index in
                 let level = levelsToUse[safe: index] ?? 0.0
                 let barHeight = max(4, CGFloat(level) * centerHeight)
